@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "network-scanner"
+version = "1.0.0"
+description = "Local network device scanner and unknown-device detector"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+
+[project.scripts]
+network-scanner = "main:main"
